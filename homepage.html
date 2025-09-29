@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lovia Multimedia App</title>
+    <style>
+        /* --- CSS for Styling and Layout --- */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image: linear-gradient( to left,rgb(0, 0, 255),red);
+            color: #333;
+        }
+        header {
+            background-color: #04ff3f; /* Dark Teal - Lovia Color */
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+        }
+        nav {
+            background-color: #00695c; /* Slightly Lighter Teal */
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        nav a {
+            float: left;
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 20px;
+            text-decoration: none;
+            transition: background-color 0.3s;
+        }
+        nav a:hover {
+            background-color: #00897b; /* Hover Color */
+        }
+        nav a.active {
+            background-color: #00897b; /* Active Tab Color */
+        }
+        .container {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+        /* Style for the Tab Content */
+        .tab-content {
+            display: none; /* Hide all content by default */
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            margin-top: 15px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.05);
+        }
+        .tab-content.active {
+            display: block; /* Show the active content */
+        }
+        /* Form Styling */
+        .join-form input[type="text"], 
+        .join-form input[type="email"],
+        .join-form input[type="number"],
+        .join-form textarea,
+        .join-form input[type="file"] {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            display: inline-block;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        .join-form button {
+            background-color: #004d40;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+        .join-form button:hover {
+            background-color: #00695c;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Lovia Multimedia Production</h1>
+        <p>Your journey in the media world starts here.</p>
+    </header>
+
+    <nav id="navbar">
+        <a href="#" class="tab-link active" data-tab="home">Home (Updates)</a>
+        <a href="Join US.html" class="tab-link" data-tab="join">Join Us</a>
+        <a href="#" class="tab-link" data-tab="tickets">Movie Tickets</a>
+        <a href="#" class="tab-link" data-tab="terms">T&C</a>
+        <a href="#" class="tab-link" data-tab="about">About Lovia</a>
+    </nav>
+
+    <div class="container">
+        <div id="home" class="tab-content active">
+            <h2>🎬 New Updates & Announcements</h2>
+            <p>Welcome to the official app for Lovia Multimedia's Actors, Crew, and Fans!</p>
+            
+            <h3>Upcoming Project: "Beautiful Sin"</h3>
+            <p>*For Crew/Actors:* The final script reading for 'Beautiful Sin' is scheduled for next Monday at 10 AM. Please check your registered email for location details. *Mandatory attendance* for all confirmed cast and key crew members.</p>
+            
+            <h3>Casting Call Success!</h3>
+            <p>Thank you to everyone who auditioned! We were overwhelmed by the talent. Final selections for the 'The Golden Stage' series will be announced by the end of the week.</p>
+        </div>
+
+        <div id="join" class="tab-content">
+            <h2>🌟 Join the Lovia Multimedia Family</h2>
+            <p>Are you an aspiring actor, crew member, or just someone passionate about production? Fill out the form below!</p>
+            
+            <form class="join-form" id="joinForm">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+                <label for="location">Current Location/City:</label>
+                <input type="text" id="location" name="location" placeholder="City, Country" required>
+
+                <label for="number">Phone Number:</label>
+                <input type="number" id="number" name="number" placeholder="e.g., +1234567890" required>
+                
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+                <label for="picture">Upload Your Picture (Headshot/Portfolio):</label>
+                <input type="file" id="picture" name="picture" accept="image/*" required>
+                
+                <label for="monologue">Monologue/Statement (For Actors: 1-2 min script; For Crew: Statement of Interest/Experience):</label>
+                <textarea id="monologue" name="monologue" rows="6" placeholder="Type your monologue or statement here..." required></textarea>
+                
+                <button type="submit">Submit Application</button>
+            </form>
+        </div>
+
+        <div id="tickets" class="tab-content">
+            <h2>🎟 Movie Premiere Tickets</h2>
+            <p>Check out the availability for our next blockbusters!</p>
+            
+            <h3>Upcoming Premiere: "Beautiful Sin"</h3>
+            <p><strong>Date:</strong> November 28, 2025 | <strong>Location:</strong> Eclipse Loung, Teshie-Accra</p>
+            <p>Tickets are currently *available*.</p>
+            <p>🚨 *Notification:* Join our mailing list (via the About tab) to be the first to know about future ticket releases!</p>
+            
+            <hr>
+
+            <h3>Past Premiere: "City Lights, Country Dreams"</h3>
+            <p>Thank you to everyone who attended! The premiere was a massive success.</p>
+        </div>
+
+        <div id="terms" class="tab-content">
+            <h2>⚖ Terms and Conditions</h2>
+            <p>This is where the official terms and conditions for using the app and engaging with Lovia Multimedia will be displayed.</p>
+            
+            <ol>
+                <li>*Data Usage:* By submitting your details on the 'Join Us' tab, you consent to Lovia Multimedia storing and using your data for casting, production, and communication purposes only.</li>
+                <li>*Content Rights:* All media, updates, and content on this app are the intellectual property of Lovia Multimedia. Unauthorized reproduction is strictly prohibited.</li>
+                <li>*Ticket Sales:* All ticket sales are final and non-refundable unless a performance is canceled by Lovia Multimedia.</li>
+                <li>*Code of Conduct:* All registered members (Actors/Crew) must adhere to the Lovia Multimedia professional code of conduct on and off-set.</li>
+            </ol>
+            <p><em>Last updated: Sept 2025.</em></p>
+        </div>
+
+        <div id="about" class="tab-content">
+            <h2>⭐ About Lovia Multimedia</h2>
+            <p>Lovia Multimedia is a leading production house dedicated to creating compelling, high-quality content that resonates with global audiences. Our mission is to tell authentic stories and foster a community of exceptional talent.</p>
+            
+            <h3>Our Vision</h3>
+            <p>To be the premier source of innovative and inspiring media across film, television, and digital platforms.</p>
+            
+            <h3>Contact Us</h3>
+            <p><strong>General Inquiries:</strong> info@loviamultimedia.com</p>
+            <p><strong>Casting Director:</strong> casting@loviamultimedia.com</p>
+            <p><strong>Office Location:</strong> [Your Business's Physical Address]</p>
+        </div>
+    </div>
+
+    <script>
+        // Function to handle the tab switching logic
+        function openTab(tabName) {
+            // 1. Get all elements with class="tab-content" and hide them
+            let i, tabcontent, tablinks;
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].style.display = "none";
+                tabcontent[i].classList.remove('active');
+            }
+
+            // 2. Get all elements with class="tab-link" and remove the "active" class
+            tablinks = document.getElementsByClassName("tab-link");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].classList.remove("active");
+            }
+
+            // 3. Show the current tab, and add an "active" class to the link that opened the tab
+            document.getElementById(tabName).style.display = "block";
+            document.getElementById(tabName).classList.add('active');
+
+            // Find the link that corresponds to the tab and set it to active
+            const activeLink = document.querySelector ([datatab= "{tabName}"]);
+            if (activeLink) {
+                activeLink.classList.add('active');
+            }
+        }
+
+        // Add event listeners to all navigation links
+        document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('.tab-link');
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(event) {
+                    event.preventDefault(); // Stop the link from trying to navigate
+                    const tabName = this.getAttribute('data-tab');
+                    openTab(tabName);
+                });
+            });
+
+            // Form Submission Simulation
+            const joinForm = document.getElementById('joinForm');
+            if (joinForm) {
+                joinForm.addEventListener('submit', function(event) {
+                    event.preventDefault(); // Stop the form from submitting normally (which would refresh the page)
+                    
+                    // In a real app, you would send this data to a server here.
+                    console.log('Form Data Collected:', new FormData(joinForm));
+                    
+                    alert('Application Submitted Successfully! A Lovia Multimedia representative will be in touch soon.');
+                    
+                    // Optionally clear the form fields
+                    joinForm.reset();
+                });
+            }
+        });
+
+        // Initially open the Home tab when the page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            openTab('home'); // Ensure 'home' is shown on load
+        });
+    </script>
+
+</body>
+</html>
